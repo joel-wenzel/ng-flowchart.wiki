@@ -132,4 +132,6 @@ export class CustomRouterStepComponent extends NgFlowchartStepComponent {
   }
 }
 ```
+***
 ![Router](https://joelwenzel.com/assets/images/Router.png)
+***
