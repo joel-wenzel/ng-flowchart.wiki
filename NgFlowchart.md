@@ -4,4 +4,4 @@ A lightweight Angular Library for building drag and drop flow charts. Chart beha
 
 # Table of Contents
 - Getting Started
-- [Creating Steps](../CreatingSteps)
+- [Creating Steps](Creating-Steps)
